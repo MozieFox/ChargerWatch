@@ -1,0 +1,12 @@
+[Unit]
+Description=USB-C charger wattage watchdog
+After=graphical-session.target
+
+[Service]
+Type=simple
+ExecStart=%h/.local/bin/charger-watch.sh
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=default.target

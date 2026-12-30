@@ -1,0 +1,5 @@
+# Optional overrides for charger-watch
+# MODEL_NAME_OVERRIDE="Dell Precision 5770"
+# MIN_WATTS_OVERRIDE=130
+# POLL_INTERVAL=3
+# DEBOUNCE_SECONDS=2
